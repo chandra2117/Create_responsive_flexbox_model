@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 05</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(254, 241, 243);
+        }
+        .cards{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 50px auto;
+            text-align: center;
+        }
+        img{
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .card{
+            width: 23%;
+            height: 120%;
+            background-color: white;
+            padding: 20px;
+            margin-top: 1%;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0.1);
+            transition: 0.5s;
+        }
+        .card:hover{
+            transform: scale(1.06);
+            box-shadow: 0px 6px 10px rgba(0,0,0.2);
+            cursor: pointer;
+        }
+        p{
+            font-size: 14px;
+            margin-top: 10px;
+            color: rgb(116, 116, 116);
+        }
+        h3{
+            color:rgb(132, 1, 255);
+            margin-top: 10px;
+        }
+        h1{
+            text-align: center;
+            color: red;
+            margin-top: 40px;
+            font-size: 40px;
+        }
+        @media (max-width: 1024px){
+            .cards{
+                margin: 20px;
+            }
+            .card{
+                width: 30%;
+                height: auto;
+            }
+            img{
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+        @media (max-width: 992px){
+            .cards{
+                gap: 25px;
+            }
+            .card{
+                width: 45%;
+            }
+            img{
+                width: 100%;
+                height: 180px;
+            }
+        }
+        @media (max-width: 768px){
+            .card{
+                width: 48%;
+                height: auto;
+            }
+        }
+        @media (max-width: 600px){
+            .cards{
+                margin: 20px;
+            }
+            .card{
+                width: 90%;
+            }
+            img{
+                width: 100%;
+                height: 180px;
+            }
+            h1{
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Tamilnadu's most famous temple</h1>
+    <div class="cards">
+        <div class="card">
+            <img src="https://bespokeindiatravel.co.uk/wp-content/uploads/2018/01/Chennai.jpg" alt="Chennai central" class="image">
+            <h3>Chennai, Tamilnadu</h3>
+            <p>Chennai is the capital of the Indian state of Tamil Nadu, located on the Coromandel Coast of the Bay of Bengal. It is a major cultural, economic, and educational center in South India, known as the "Cultural Capital of South India" and the "Health Capital of India". The city, formerly known as Madras, is a major hub for the automobile industry, earning it the nickname "Detroit of Asia," and is also a significant exporter of software services</p>
+        </div>
+        <div class="card">
+            <img src="https://experiencemyindia.com/wp-content/uploads/2024/11/Mahabalipuram.jpg.webp" alt="Mahabaliburam" class="image">
+            <h3>Mahabaliburam, Tamilnadu</h3>
+            <p>Mahabalipuram is a historic coastal town in Tamil Nadu, famous for its ancient rock-cut architecture and as a UNESCO World Heritage Site. It was an important port under the Pallava dynasty from the 4th to 9th centuries, and the town's monuments, including the Shore Temple, Pancha Rathas, and various cave temples, were built during this period. Today, it is a popular destination for its historical significance, beautiful beach, and local cuisine</p>
+        </div>
+        <div class="card">
+            <img src="https://t4.ftcdn.net/jpg/03/86/60/11/360_F_386601151_dxzbWts2ButDbN2G0B9rlXxfuCk2dnA7.jpg" alt="Kanyakumari" class="image">
+            <h3>Kanyakumari, Tamilnadu</h3>
+            <p>Kanyakumari is a prominent pilgrimage site in India, known for its ancient temples and unique geographic location at the southernmost tip of mainland India, where the Arabian Sea, Bay of Bengal, and Indian Ocean converge. Key sites include the Kumari Amman Temple, dedicated to the virgin goddess Parvati; the Vivekananda Rock Memorial; and the Thiruvalluvar Statue. The convergence of the three seas also makes it a popular spot.</p>
+        </div>
+        <div class="card">
+            <img src="https://www.visittnt.com/blog/wp-content/uploads/2017/02/Ooty.jpg" alt="Ooty and Kodaikanal" class="image">
+            <h3>Ooty and Kodaikanal, Tamilnadu</h3>
+            <p>Ooty and Kodaikanal are popular hill stations in Tamil Nadu, South India, each with a distinct charm. Ooty, known as the "Queen of Hill Stations," is famous for its sprawling tea estates, colonial architecture, and the UNESCO-listed Nilgiri Mountain Railway. Kodaikanal, or the "Princess of Hill Stations," offers a more tranquil experience with serene lakes, dense forests, and scenic waterfalls. Ooty attracts a wider range of tourists, while Kodaikanal is ideal.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.cnbctv18.com/wp-content/uploads/2023/01/Madurai-temple-city-1019x573.jpg" alt="Madurai" class="image">
+            <h3>Madurai, Tamilnadu</h3>
+            <p>Madurai is an ancient and culturally significant temple city in southern India, often called the "Athens of the East," famous for the Meenakshi Amman Temple. The city is laid out with the temple at its center, surrounded by streets arranged in concentric squares, and is a vibrant hub for pilgrimage, art, and architecture. The Meenakshi Amman Temple is a stunning example of Dravidian architecture, dedicated to the goddess Meenakshi and her consort Sundareshwar.</p>
+        </div>
+        <div class="card">
+            <img src="https://www.mahabalipuram.org/wp-content/uploads/2022/09/Side_profile_Brihadeeswara-scaled.jpeg" alt="Tanjavur" class="image">
+            <h3>Tanjavur, Tamilnadu</h3>
+            <p>Thanjavur is a historic city in Tamil Nadu known as a "Rice Bowl" and famed for the Brihadeeswara Temple, a UNESCO World Heritage site built by the Chola emperor Rajaraja I around 1010 CE. The temple, a masterpiece of Chola architecture, is dedicated to Shiva and is noted for its massive scale, unique granite construction, and impressive vimana. Beyond its iconic temple, Thanjavur is also a cultural hub with other attractions like the Vijayanagar Fort, Sarasvati Mahal Library, and industries.</p>
+        </div>
+    </div>
+</body>
+</html>
