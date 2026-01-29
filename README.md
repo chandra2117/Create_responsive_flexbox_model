@@ -8,10 +8,10 @@ I used flexbox layout model to design the UI.
 The content shows famous districts of Tamilnadu.</p>
 
 ## Technologies used
-<li>HTML</li>
-<li>CSS</li>
-<li>Media Queries</li>
-<li>VS code</li>
+- HTML
+- CSS
+- Media Queries
+- VS code
 
 ## Features
 - Flexbox layout for alignment
